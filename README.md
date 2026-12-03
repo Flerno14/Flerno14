@@ -1,10 +1,8 @@
-<!-- Banner -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5865F2,100:38BDF8&height=220&section=header&text=Guilherme%20Trombetta&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Bem-vindo%20ao%20meu%20universo%20de%20c%C3%B3digo&descAlignY=60&descSize=18"
-    width="100%"
-    alt="Banner do perfil Guilherme Trombetta"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
+    <img src="./light_mode.svg" width="985" alt="Retrato ASCII de Guilherme Melnik Trombetta ao lado de sua formação, tecnologias e atividade no GitHub">
+  </picture>
 </p>
 
 <div align="center">
